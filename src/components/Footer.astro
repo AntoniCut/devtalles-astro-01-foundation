@@ -1,0 +1,120 @@
+---
+
+/*
+    -------------------------------------------------------------------------
+    ----------  dev-talles.antonydev.tech/  ---------------------------------
+    ----------  /astro-framework-sitios-web-orientados-contenido/  ----------
+    ----------  /01-foundation/  --------------------------------------------
+    ----------  /src/components/  -------------------------------------------
+    ----------  /Footer.astro  ----------------------------------------------
+    -------------------------------------------------------------------------
+    -------------------------------------------------------------------------
+*/
+
+
+import.meta.env.PUBLIC_BASE_URL;
+
+const base = import.meta.env.PUBLIC_BASE_URL;
+
+
+---
+
+
+
+<footer class="layout__footer"> 
+    
+
+    <!--  -----  Astro Logo  -----  -->
+    <a 
+        href="https://docs.astro.build/en/getting-started/" 
+        target="_blank" 
+        rel="noopener noreferrer"
+    >
+
+        <img 
+            class="footer__logo"
+            src=`${base}astro-official.svg`
+            alt="Astro Logo"
+        >
+
+    </a>
+
+
+    <!--  -----  DevTalles Logo  -----  -->
+    <a 
+        href="https://cursos.devtalles.com/" 
+        target="_blank" 
+        rel="noopener noreferrer"
+    >
+
+        <img 
+            class="footer__logo"
+            src=`${base}devtalles-icon.png`
+            alt="DevTalles Logo"
+        >
+        
+    </a>
+
+
+    <!--  -----  Footer Title  -----  -->
+    <h2 class="footer__title"> 
+        Foundation del Curso de Astro de Dev/Talles by &copy; Fernando Herrera 
+    </h2>
+
+
+    <!--  -----  Astro Logo  -----  -->
+    <a 
+        href="https://docs.astro.build/en/getting-started/" 
+        target="_blank" 
+        rel="noopener noreferrer"
+    >
+
+        <img 
+            class="footer__logo"
+            src=`${base}astro-official.svg`
+            alt="Astro Logo"
+        >
+
+    </a>
+
+
+    <!--  -----  DevTalles Logo  -----  -->
+    <a 
+        href="https://cursos.devtalles.com/" 
+        target="_blank" 
+        rel="noopener noreferrer"
+    >
+
+        <img 
+           class="footer__logo"
+            src=`${base}devtalles-icon.png`
+            alt="DevTalles Logo"
+        >
+        
+    </a>
+
+</footer>
+
+
+<style>
+	
+    .layout__footer {
+        width: 100%;
+        display: flex;
+        justify-content: space-between;
+        flex-wrap: wrap;
+        padding: 20px;
+        background-color: azure;
+    }
+
+    .footer__logo {
+        width: 30px;
+        height: 30px;
+    }
+
+    .footer__title {
+        color: #3be425ab;
+        font-size: 24px;
+    }
+        
+</style>

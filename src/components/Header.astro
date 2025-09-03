@@ -1,0 +1,151 @@
+---
+
+/*
+    -------------------------------------------------------------------------
+    ----------  dev-talles.antonydev.tech/  ---------------------------------
+    ----------  /astro-framework-sitios-web-orientados-contenido/  ----------
+    ----------  /01-foundation/  --------------------------------------------
+    ----------  /src/components/  -------------------------------------------
+    ----------  /Header.astro  ----------------------------------------------
+    -------------------------------------------------------------------------
+    -------------------------------------------------------------------------
+*/
+
+import.meta.env.PUBLIC_BASE_URL;
+
+const base = import.meta.env.PUBLIC_BASE_URL;
+
+interface Props {
+    title: string;
+}
+
+const { title } = Astro.props;
+
+---
+
+
+
+<header class="layout__header">
+
+
+    <!--  -----  container logos  -----  -->
+    <div class="header__logos">
+
+        <!--  -----  Astro Logo  -----  -->
+        <a 
+            href="https://docs.astro.build/en/getting-started/" 
+            target="_blank" 
+            rel="noopener noreferrer"
+        >
+
+            <img 
+                class="header__logo"
+                src=`${base}astro-official.svg`
+                alt="Astro Logo"
+            >
+
+        </a>
+    
+
+        <!--  -----  DevTalles Logo  -----  -->
+        <a 
+            href="https://cursos.devtalles.com/" 
+            target="_blank" 
+            rel="noopener noreferrer"
+        >
+
+            <img 
+            class="header__logo"
+                src=`${base}devtalles-icon.png`
+                alt="DevTalles Logo"
+            >
+            
+        </a>
+
+    </div>
+    
+    
+
+    <!--  -----  Title  -----  -->
+    <h1 class="header__title"> 
+        { title } 
+    </h1>
+
+
+    <!--  -----  container logos  -----  -->
+    <div class="header__logos">
+
+        <!--  -----  Astro Logo  -----  -->
+        <a 
+            href="https://docs.astro.build/en/getting-started/" 
+            target="_blank" 
+            rel="noopener noreferrer"
+        >
+
+            <img 
+                class="header__logo"
+                src=`${base}astro-official.svg`
+                alt="Astro Logo"
+            >
+
+        </a>
+    
+
+        <!--  -----  DevTalles Logo  -----  -->
+        <a 
+            href="https://cursos.devtalles.com/" 
+            target="_blank" 
+            rel="noopener noreferrer"
+        >
+
+            <img 
+                class="header__logo"
+                src=`${base}devtalles-icon.png`
+                alt="DevTalles Logo"
+            >
+            
+        </a>
+
+    </div>
+
+
+</header>
+
+
+<style>
+	
+    .layout__header {
+        width: 100%;
+        display: flex;
+        justify-content: space-between;
+        flex-wrap: wrap;
+        padding: 20px 50px;
+        background-color: azure;
+    }
+
+    @media (max-width: 600px) {
+        
+        .layout__header {
+            flex-direction: column;
+            align-items: center;
+            text-align: center;
+        }
+    }
+
+    .header__logos {
+        display: flex;
+        gap: 15px;
+        align-items: center;
+    }
+
+    .header__logo {
+        width: 50px;
+        height: 50px;
+    }
+
+    .header__title {
+        color: #3be425ab;
+        font-size: 36px;
+    }
+        
+</style>

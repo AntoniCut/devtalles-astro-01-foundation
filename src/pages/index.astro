@@ -1,11 +1,60 @@
 ---
-import Welcome from '../components/Welcome.astro';
-import Layout from '../layouts/Layout.astro';
 
-// Welcome to Astro! Wondering what to do next? Check out the Astro documentation at https://docs.astro.build
-// Don't want to use any of this? Delete everything in this file, the `assets`, `components`, and `layouts` directories, and start fresh.
+/*
+    -------------------------------------------------------------------------
+    ----------  dev-talles.antonydev.tech/  ---------------------------------
+    ----------  /astro-framework-sitios-web-orientados-contenido/  ----------
+    ----------  /01-foundation/  --------------------------------------------
+    ----------  /src/pages/  ------------------------------------------------
+    ----------  /index.astro  -----------------------------------------------
+    -------------------------------------------------------------------------
+*/
+
+import Layout from '@layouts/Layout.astro';
+
+const name = 'Antonio Francisco Cutillas Garcia';
+const now  = new Date();
+
 ---
 
-<Layout>
-	<Welcome />
+
+<Layout 
+    titlePage='Foundation | Home Page' 
+    titleHeader='Home Page'
+>
+  
+    <h2> Mi name es: { name } </h2>
+
+    <p id="date">      
+        Momento actual: { now.toLocaleTimeString() } 
+        <br> 
+        Año { now.getFullYear() }
+    </p>
+
+    <p>      
+         <span id="dateReal"> </span>
+         <br> 
+         <span id="year"> </span>
+         
+    </p>
+
+          
+    <script>
+
+        import { updateCurrentDate } from "../scripts/update-current-date.ts";
+        
+        document.addEventListener('astro:page-load', () => updateCurrentDate());
+                                   
+    </script>
+    
+    <style>
+
+        p {
+            width: 300px;
+            text-align: left;
+            font-size: 18px;;
+        }
+       
+    </style>
+
 </Layout>

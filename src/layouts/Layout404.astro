@@ -1,0 +1,50 @@
+---
+
+/*
+    -------------------------------------------------------------------------
+    ----------  dev-talles.antonydev.tech/  ---------------------------------
+    ----------  /astro-framework-sitios-web-orientados-contenido/  ----------
+    ----------  /01-foundation/  --------------------------------------------
+    ----------  /src/layouts/  ----------------------------------------------
+    ----------  /Layout404.astro  -------------------------------------------
+    -------------------------------------------------------------------------
+*/
+
+import { ClientRouter } from 'astro:transitions';
+//import.meta.env.PUBLIC_BASE_URL;
+
+import "@styles/404.css";
+
+
+//const base = import.meta.env.PUBLIC_BASE_URL;
+
+interface Props {
+    title: string;
+    age?: number;
+    isActive?: boolean;
+}
+
+const { title, age, isActive } = Astro.props;
+
+---
+
+
+<!doctype html>
+<html lang="es">
+    
+    <head>
+        <meta charset="utf-8" />
+        <link rel="icon" type="image/svg+xml" href=`/astro-official.svg` />
+        <meta name="viewport" content="width=device-width" />
+        <meta name="generator" content={Astro.generator} />
+        <title>{title}</title>
+        <ClientRouter />
+    </head>
+
+    <body>
+    
+        <slot />
+
+    </body>
+
+</html>

@@ -1,0 +1,78 @@
+---
+
+
+/*
+    -------------------------------------------------------------------------
+    ----------  dev-talles.antonydev.tech/  ---------------------------------
+    ----------  /astro-framework-sitios-web-orientados-contenido/  ----------
+    ----------  /01-foundation/  --------------------------------------------
+    ----------  /src/layouts/  ----------------------------------------------
+    ----------  /Navbar.astro  ----------------------------------------------
+    -------------------------------------------------------------------------
+*/
+
+
+//  -----  Cargar variable de entorno  -----
+import.meta.env.PUBLIC_BASE_URL;
+
+const base = import.meta.env.PUBLIC_BASE_URL;
+const navTitle = 'Navigation';
+
+---
+
+
+
+<div class="layout__navbar">
+
+    <span class="navbar__title"> { navTitle } </span>
+
+    <nav class="navbar__links">
+        <a href=`${base}`> Home Page </a>
+        <a href=`${base}about`> About Page </a>
+        <a href=`${base}contact`> Contact Page </a>
+        <a href=`${base}welcome-to-astro`> Welcome to Astro </a>
+    </nav>
+
+</div>
+
+
+
+<style>
+	
+    .layout__navbar {
+        width: 100%;
+        display: flex;
+        flex-direction: column;
+        align-items: center;
+        gap: 10px;
+        background-color: #c6dff5;
+    }
+
+    .navbar__title {
+        font-size: 32px;
+        font-weight: bold;
+    }
+
+    .navbar__links {
+        display: flex;
+        justify-content: space-around;
+        flex-wrap: wrap;
+        gap: 30px;
+    }
+
+    @media (max-width: 480px) {
+        
+        .navbar__links {
+            flex-direction: column;
+            align-items: center;
+        }
+
+    }
+
+    .navbar__links a {
+        font-size: 24px;
+        font-weight: bold;
+        text-decoration: none;
+    }
+       
+</style>
